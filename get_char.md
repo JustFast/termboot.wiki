@@ -6,3 +6,4 @@ O: ah
 NOTES:
 * Will not print out the character you typed
 
+USED_REGISTERS: `ah` `al`
