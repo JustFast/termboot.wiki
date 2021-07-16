@@ -8,3 +8,9 @@ NOTES:
 * Will print out what the user has typed
 
 USED_REGISTERS: `ah` `al` `bx` `dx`
+
+```nasm
+buf times 20 db 0
+mov bx, buf
+call get_string
+```
