@@ -2,3 +2,6 @@
 
 * [[stdio]]
     * [[print_char]]
+    * [[print_string]]
+    * [[get_char]]
+    * [[get_string]]
