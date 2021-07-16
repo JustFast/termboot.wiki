@@ -1,4 +1,4 @@
-## Wiki ##
+## [[Home]] ##
 
 * [[stdio]]
     * [[print_char]]
