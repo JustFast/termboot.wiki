@@ -10,5 +10,5 @@ USED_REGISTERS: `ah` `al`
 
 ```nasm
 mov al, "b"
-call print_char
+call print_char ; prints out b
 ```
