@@ -12,4 +12,5 @@ USED_REGISTERS: `al` `ah` `bx`
 ```nasm
 db message "This is a string!",0
 mov bx, msg
-call print_string```
+call print_string
+```
