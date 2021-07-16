@@ -1,1 +1,0 @@
-`stdio.asm` is a library located in the `include` directory. It provides basic functions to interface with the terminal eg displaying text to the screen or getting text from the screen.
