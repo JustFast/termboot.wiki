@@ -7,4 +7,9 @@ NOTES:
 * If there is no string terminate character (0) the function will read memory until it reaches it
 * bx register is moved to the end of the string
 
-USED_REGISTERS: `al` `ah` `bx` 
+USED_REGISTERS: `al` `ah` `bx`
+
+```nasm
+db message "This is a string!",0
+mov bx, msg
+call print_string```
