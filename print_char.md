@@ -5,3 +5,5 @@ O: NULL
 
 NOTES:
 * If the character that you are trying to print is character 13(\n), `print_char` will also print the 10(carriage return) character.
+
+USED_REGISTERS: `ah` `al`
