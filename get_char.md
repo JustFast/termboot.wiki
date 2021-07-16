@@ -7,3 +7,9 @@ NOTES:
 * Will not print out the character you typed
 
 USED_REGISTERS: `ah` `al`
+
+```nasm
+call get_char
+; mov al, ah
+; call print_char
+```
