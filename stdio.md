@@ -1,0 +1,1 @@
+stdio.asm is located in the `include` directory and has your basic functions to interface with the terminal.
