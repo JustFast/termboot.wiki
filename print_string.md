@@ -6,3 +6,5 @@ O: NULL (will move bx register to the end of your string however)
 NOTES:
 * If there is no string terminate character (0) the function will read memory until it reaches it
 * bx register is moved to the end of the string
+
+USED_REGISTERS: `al` `ah` `bx` 
