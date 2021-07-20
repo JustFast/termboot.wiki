@@ -9,6 +9,7 @@ NOTES:
 * Will print out what the user has typed
 * When exceeding buffer length, function will terminate
 * DON'T type in ANY ansi escape characters (eg arrow keys or ctrl+c)
+* Backspace unsupported for now
 
 USED_REGISTERS: `ah` `al` `bx` `dx` `di`
 
