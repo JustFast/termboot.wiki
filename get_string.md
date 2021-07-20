@@ -1,7 +1,7 @@
 `get_string` will overwrite a user created buffer with what the user types in. This function is a work in progress because it does not have any safety or limitations to how much of the buffer the user can overwrite.
 
 I: bx (start of buffer)  
-I: di (length of buffer)  
+I: dx (length of buffer)  
 O: bx (is at start of buffer but has user inputted string)  
 
 NOTES:
@@ -16,6 +16,6 @@ USED_REGISTERS: `ah` `al` `bx` `dx` `di`
 ```nasm
 buf times 20 db 0
 mov bx, buf
-mov di, 20
+mov dx, 20
 call get_string
 ```
