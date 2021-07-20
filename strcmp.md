@@ -1,8 +1,8 @@
 `strcmp` compares two strings and checks if they are equal. O(N) usually.
 
-I: dx register string1
-I: bx register string2
-O: Zero flag
+I: dx register string1  
+I: bx register string2  
+O: Zero flag  
 
 NOTES:
 * Remember to add \0 at the end of your string
