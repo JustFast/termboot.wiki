@@ -1,0 +1,1 @@
+Standard string library. Has all the things you need for string use and manipulation.
