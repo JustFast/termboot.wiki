@@ -10,6 +10,7 @@ NOTES:
 * When exceeding buffer length, function will terminate
 * DON'T type in ANY ansi escape characters (eg arrow keys or ctrl+c)
 * Backspace unsupported for now
+* Last 2 characters of your buffer cannot be set for they contain \n and \0 characters (so remember to make your buffer with an extra two characters)
 
 USED_REGISTERS: `ah` `al` `bx` `dx` `di`
 
